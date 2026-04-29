@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hidden Glow Beauty Studio</title>
+
+<style>
+body {margin:0;font-family:Arial;background:#fff5f7;color:#333}
+header {background:linear-gradient(to right,#fbcfe8,#fecdd3);text-align:center;padding:80px 20px}
+h1{font-size:48px}
+button{padding:12px 20px;border:none;border-radius:20px;background:#ec4899;color:#fff;cursor:pointer}
+section{padding:60px 20px;max-width:1000px;margin:auto;text-align:center}
+.services,.pricing,.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;padding:20px;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.1)}
+.gallery img{width:100%;border-radius:10px;height:180px;object-fit:cover}
+form{display:flex;flex-direction:column;gap:10px;max-width:400px;margin:auto}
+input,select{padding:10px;border-radius:10px;border:1px solid #ccc}
+footer{text-align:center;padding:20px;background:#fff}
+.chat-btn{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px;border-radius:50%;font-size:20px;text-decoration:none}
+.poster{background:url('87dbae17-bf67-47d4-a6e2-463182ec3581.jpg') center/cover;height:800px;margin:40px 0;border-radius:15px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Hidden Glow Beauty Studio</h1>
+<p>Enhancing Your Natural Beauty</p>
+<button onclick="scrollToBooking()">Book Appointment</button>
+</header>
+
+<div class="poster"></div>
+<section>
+<h2>About Us</h2>
+<p>We provide premium beauty services including skincare, makeup, and self-care treatments.</p>
+</section>
+
+<section>
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">Facial Treatments</div>
+<div class="card">Makeup Services</div>
+<div class="card">Lash Extensions</div>
+<div class="card">Skin Care</div>
+<div class="card">Waxing</div>
+<div class="card">Spa Packages</div>
+</div>
+</section>
+
+<section>
+<h2>Pricing</h2>
+<div class="pricing">
+<div class="card">Facial - ₱500</div>
+<div class="card">Makeup - ₱800</div>
+<div class="card">Lashes - ₱700</div>
+<div class="card">Waxing - ₱400</div>
+</div>
+</section>
+<section>
+<h2>Video</h2>
+<div class="vids">
+<video width="80%" height="600vh" controls>
+<source src="ab2c70cf-03bd-48ed-a81d-36040d2d738f.mp4" type="video/mp4">
+
+</video>
+</div>
+</section>
+<section>
+<h2>Gallery</h2>
+<div class="gallery">
+<a href="824af474-dcd0-4777-8386-cbba041fe7b2.jpg" target="_blank"><img src="824af474-dcd0-4777-8386-cbba041fe7b2.jpg" alt="Gallery Image"></a>
+<a href="7032dd0e-7c97-4a90-8601-ea8a1596f453.jpg" target="_blank"><img src="7032dd0e-7c97-4a90-8601-ea8a1596f453.jpg" alt="Gallery Image"></a>
+<a href="593558aa-4017-4a2a-9c74-34d8135edd32.jpg" target="_blank"><img src="593558aa-4017-4a2a-9c74-34d8135edd32.jpg" alt="Gallery Image"></a>
+<a href="6b5fe14b-918e-414a-a54e-bad63c88569a.jpg" target="_blank"><img src="6b5fe14b-918e-414a-a54e-bad63c88569a.jpg" alt="Gallery Image"></a>
+<a href="d9f22761-d9fb-49a4-b0b0-05c3c508c54a.jpg" target="_blank"><img src="d9f22761-d9fb-49a4-b0b0-05c3c508c54a.jpg" alt="Gallery Image"></a>
+<a href="673c5838-23b2-4463-979d-54f276e52619.jpg" target="_blank"><img src="673c5838-23b2-4463-979d-54f276e52619.jpg" alt="Gallery Image"></a>
+</div>
+</section>
+
+<section id="booking">
+<h2>Book Appointment</h2>
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="date" required>
+<input type="time" required>
+<select required>
+<option value="">Select Service</option>
+<option>Facial</option>
+<option>Makeup</option>
+<option>Lashes</option>
+<option>Waxing</option>
+</select>
+<button type="submit">Submit Booking</button>
+</form>
+</section>
+
+<section>
+<h2>Contact Us</h2>
+<p>Email: malacadcath@gmail.com</p>
+<p>Phone: +63 9452785672</p>
+<p>Location: Purok 1, Barangay Tejero General Trias, Cavite, Philippines</p>
+</section>
+
+<a href="https://wa.me/639452785672" class="chat-btn">💬</a>
+
+<footer>
+<p>© 2026 Hidden Glow Beauty Studio</p>
+</footer>
+
+<script>
+function scrollToBooking(){document.getElementById('booking').scrollIntoView({behavior:'smooth'})}
+function submitForm(e){e.preventDefault();alert('Booking submitted! We will contact you soon.')}
+</script>
+
+</body>
+</html>
